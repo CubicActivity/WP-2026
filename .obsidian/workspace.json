@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "d47b41c648e9e65d",
+    "type": "split",
+    "children": [
+      {
+        "id": "da0663461016f0b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7e3068f18f93c97",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Teorija prv kolokvium"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "73b98113218563d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3076d577341f855",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be5a71dfc0f3ba68",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2ac1db6171ad0a63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4e6292871ea28473",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "right": {
+    "id": "21335b49e0c1c310",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ffe3ca04b8ba909",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "11890a72dd593e78",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e36238149bc5be69",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "dc80115d1a623b65",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d8f376a8f01eac3a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e267f537f88c861a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "c7e3068f18f93c97",
+  "lastOpenFiles": [
+    "file:C:/Users/angel/Desktop/WP-2026/README.md",
+    "Theory/Veb Programiranje/37.jpg",
+    "Theory/Veb Programiranje/38.1.png",
+    "Theory/Veb Programiranje/38.2.png",
+    "Theory/Veb Programiranje/39.png",
+    "Theory/Veb Programiranje/40.jpg",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md",
+    "Theory/Veb Programiranje/Pasted image 20261119192426.png",
+    "Theory/Veb Programiranje/12.png",
+    "Theory/Veb Programiranje/9.png",
+    "Theory/Veb Programiranje/6.png",
+    "Theory/Veb Programiranje/5.png"
+  ]
+}
