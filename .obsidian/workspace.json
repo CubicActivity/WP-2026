@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "dab99b5231670abf",
+        "id": "3c50183175845ed0",
         "type": "tabs",
         "children": [
           {
-            "id": "12861158ddcf6d61",
+            "id": "f7183d2fbe97c2f6",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Theory/Veb Programiranje/Teorija vtor kolokvium/Teorija vtor kolokvium.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Teorija vtor kolokvium"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -187,25 +185,32 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "12861158ddcf6d61",
+  "active": "f7183d2fbe97c2f6",
   "lastOpenFiles": [
-    "Theory/Veb Programiranje/Teorija vtor kolokvium/Drawing 2026-11-27 00.30.56.excalidraw.md",
-    "Theory/Veb Programiranje/Teorija vtor kolokvium/Images",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/ServletBasics.png",
     "Theory/Veb Programiranje/Teorija prv kolokvium/Teorija prv kolokvium.md",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/WP_PRV_KOLOKVIUM_FINAL_FINAL.pdf",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/1.png",
     "Theory/Veb Programiranje/Teorija vtor kolokvium/Teorija vtor kolokvium.md",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/2.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/1.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/Pasted image 20261119192426.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/Pasted image 20261119192426.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/9.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/8.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/7.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/6.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/5.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/40.jpg",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja/39.png",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/sliki_prashanja",
+    "Theory/Veb Programiranje/Teorija prv kolokvium/vp_sredeni_prashanja.docx",
+    "Theory/Veb Programiranje/Teorija vtor kolokvium/VpTeorijaVtorOdgovoreni.pdf",
+    "wp-book.pdf",
+    "Practical/Чекори за решавање задача практично - Веб Програмирање-1.pdf",
+    "Practical/Испитни Веб Програмирање - практично/wp-2024-exam-example-main.zip",
+    "Practical/Испитни Веб Програмирање - практично/kol2025-g2-main.zip",
+    "Practical/Испитни Веб Програмирање - практично/kol2025-g1.zip",
+    "Theory/Veb Programiranje/Teorija vtor kolokvium/Drawing 2026-11-27 00.30.56.excalidraw.md",
     "README.md",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images",
-    "Theory/Veb Programiranje/Teorija vtor kolokvium",
-    "file:C:/Users/angel/Desktop/WP-2026/README.md",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/37.jpg",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/38.1.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/38.2.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/39.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/40.jpg",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/12.png",
-    "Theory/Veb Programiranje/Teorija prv kolokvium/Images/9.png"
+    "file:C:/Users/angel/Desktop/WP-2026/README.md"
   ]
 }
