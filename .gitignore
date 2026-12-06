@@ -1,0 +1,5 @@
+# Ignore everything in Practical-Exercises except .zip and .pdf files
+Practical-Exercises/**
+!Practical-Exercises/**/
+!Practical-Exercises/**/*.zip
+!Practical-Exercises/**/*.pdf

@@ -15,7 +15,7 @@ import org.thymeleaf.web.servlet.JakartaServletWebApplication;
 import java.io.IOException;
 import java.util.List;
 
-@WebServlet(name = "WorkshopListServlet", urlPatterns = "/")
+@WebServlet(name = "WorkshopListServlet", urlPatterns = "")
 public class WorkshopListServlet extends HttpServlet {
 
     private final WorkshopService workshopService;
@@ -28,8 +28,11 @@ public class WorkshopListServlet extends HttpServlet {
 
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        String text = req.getParameter("text");
+        String textParam = req.getParameter("text");
         String maxPriceParam = req.getParameter("maxPrice");
+
+        // празните параметри се третираат како null
+        String text = (textParam == null || textParam.isBlank()) ? null : textParam;
 
         Double maxPrice = null;
         if (maxPriceParam != null && !maxPriceParam.isBlank()) {
@@ -40,8 +43,9 @@ public class WorkshopListServlet extends HttpServlet {
             }
         }
 
-        boolean hasSearch = (text != null && !text.isBlank()) || maxPrice != null;
-        List<Workshop> workshops = hasSearch ? workshopService.search(text, maxPrice) : workshopService.listAll();
+        // ако е испратен барем еден од параметрите, се повикува search()
+        boolean searchSubmitted = textParam != null || maxPriceParam != null;
+        List<Workshop> workshops = searchSubmitted ? workshopService.search(text, maxPrice) : workshopService.listAll();
 
         IWebExchange webExchange = JakartaServletWebApplication.buildApplication(getServletContext()).buildExchange(req, resp);
 
