@@ -4,8 +4,8 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/Labs/Lab1/pom.xml" />
         <option value="$PROJECT_DIR$/Lab1/pom.xml" />
+        <option value="$PROJECT_DIR$/Labs/Lab2/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
