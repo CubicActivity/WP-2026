@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: workshops-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: workshops
+      POSTGRES_USER: workshops_user
+      POSTGRES_PASSWORD: workshops_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - workshops_pgdata:/var/lib/postgresql/data
+
+volumes:
+  workshops_pgdata:
+    driver: local
