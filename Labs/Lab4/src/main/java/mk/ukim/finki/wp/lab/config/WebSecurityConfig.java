@@ -26,7 +26,7 @@ public class WebSecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
-                .csrf(csrf -> csrf.ignoringRequestMatchers("/h2/**", "/servlet/**"))
+                .csrf(csrf -> csrf.ignoringRequestMatchers("/h2-console/**"))
                 .headers(headers -> headers.frameOptions(org.springframework.security.config.annotation.web.configurers.HeadersConfigurer.FrameOptionsConfig::sameOrigin))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/", "/workshops", "/login", "/error", "/access-denied", "/css/**").permitAll()
@@ -35,8 +35,8 @@ public class WebSecurityConfig {
                         .requestMatchers("/workshops/delete/{id}").hasRole("ADMIN")
                         .requestMatchers("/registration").hasRole("USER")
                         .requestMatchers("/my-registrations/**").hasRole("USER")
-                        .requestMatchers("/my-workshops/**").hasRole("INSTRUCTOR")
-                        .requestMatchers("/h2/**", "/servlet/**").hasRole("ADMIN")
+                        .requestMatchers("/my-workshops/**").hasAnyRole("INSTRUCTOR", "ADMIN")
+                        .requestMatchers("/h2-console/**").hasRole("ADMIN")
                         .anyRequest().authenticated()
                 )
                 .formLogin(form -> form
@@ -51,10 +51,8 @@ public class WebSecurityConfig {
                 )
                 .logout(logout -> logout
                         .logoutUrl("/logout")
-                        .clearAuthentication(true)
-                        .invalidateHttpSession(true)
-                        .deleteCookies("JSESSIONID")
                         .logoutSuccessUrl("/login?logout")
+                        .permitAll()
                 )
                 .exceptionHandling(ex -> ex.accessDeniedPage("/access-denied"));
 

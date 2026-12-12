@@ -1,23 +1,36 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
-<head><title>My Registrations</title></head>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>My Registrations</title>
+    <div th:replace="~{fragments :: css}"></div>
+</head>
 <body>
-<h1>My Registrations</h1>
-<div th:if="${registrations.empty}"><p>No registrations found.</p></div>
-<table th:unless="${registrations.empty}">
-    <tr><th>Workshop</th><th>Instructor</th><th>Seats</th><th>Total Price</th><th>Action</th></tr>
+
+<div th:replace="~{fragments :: navbar}"></div>
+
+<table style="width:100%; border-collapse:collapse; margin-top:20px;">
+    <tr style="background:#f2f2f2;">
+        <th style="padding:8px; border:1px solid #ddd;">Workshop</th>
+        <th style="padding:8px; border:1px solid #ddd;">Instructor</th>
+        <th style="padding:8px; border:1px solid #ddd;">Seats</th>
+        <th style="padding:8px; border:1px solid #ddd;">Total Price</th>
+        <th style="padding:8px; border:1px solid #ddd;">Action</th>
+    </tr>
     <tr th:each="reg : ${registrations}">
-        <td th:text="${reg.workshop.title}"></td>
-        <td th:text="${reg.workshop.instructor.name}"></td>
-        <td th:text="${reg.numSeats}"></td>
-        <td th:text="${reg.workshop.price * reg.numSeats}"></td>
-        <td>
+        <td style="padding:8px; border:1px solid #ddd;" th:text="${reg.workshop.title}"></td>
+        <td style="padding:8px; border:1px solid #ddd;" th:text="${reg.workshop.instructor.name + ' ' + reg.workshop.instructor.surname}"></td>
+        <td style="padding:8px; border:1px solid #ddd;" th:text="${reg.numSeats}"></td>
+        <td style="padding:8px; border:1px solid #ddd;" th:text="${reg.workshop.price * reg.numSeats} + ' MKD'"></td>
+        <td style="padding:8px; border:1px solid #ddd;">
             <form th:action="@{/my-registrations/{id}/cancel(id=${reg.id})}" method="post">
-                <button type="submit">Cancel</button>
+                <button type="submit" style="background:#dc3545; color:white; border:none; padding:5px 10px; cursor:pointer;">Cancel</button>
             </form>
         </td>
     </tr>
+    <tr th:if="${#lists.isEmpty(registrations)}">
+        <td colspan="5" style="text-align:center; padding:20px;">No registrations found.</td>
+    </tr>
 </table>
-<a th:href="@{/workshops}">Back to Workshops</a>
 </body>
 </html>

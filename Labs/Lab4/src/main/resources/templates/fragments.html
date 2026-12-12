@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <th:block th:fragment="css">
+        <style>
+            body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; }
+            .header { border-bottom: 1px solid #ccc; padding-bottom: 10px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+            .badge { padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-left: 10px; color: white; }
+            .badge-admin { background-color: #dc3545; }
+            .badge-instructor { background-color: #0d6efd; }
+            .badge-user { background-color: #198754; }
+        </style>
+    </th:block>
+
+    <nav th:fragment="navbar">
+        <div class="header">
+            <h1>Workshop App</h1>
+            <div sec:authorize="isAuthenticated()">
+                <span><strong sec:authentication="name"></strong></span>
+                <span class="badge badge-admin" sec:authorize="hasRole('ADMIN')">ADMIN</span>
+                <span class="badge badge-instructor" sec:authorize="hasRole('INSTRUCTOR')">INSTRUCTOR</span>
+                <span class="badge badge-user" sec:authorize="hasRole('USER')">USER</span>
+
+                <a th:href="@{/workshops}" style="margin-left:15px;">All Workshops</a>
+                <a sec:authorize="hasRole('USER')" th:href="@{/my-registrations}" style="margin-left:15px;">My Registrations</a>
+                <a sec:authorize="hasRole('INSTRUCTOR')" th:href="@{/my-workshops}" style="margin-left:15px;">My Workshops</a>
+
+                <form th:action="@{/logout}" method="post" style="display:inline; margin-left:15px;">
+                    <button type="submit">Logout</button>
+                </form>
+            </div>
+            <div sec:authorize="isAnonymous()">
+                <a th:href="@{/login}">Login</a>
+            </div>
+        </div>
+    </nav>
+</head>
+</html>
