@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="utf-8">
+    <title th:text="${workshop != null} ? 'Edit Workshop' : 'Add Workshop'">Workshop Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 20px; }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, select { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+        button { margin-top: 20px; padding: 10px 20px; background: #007bff; color: white; border: none; cursor: pointer; }
+        .readonly-field { background: #eee; border: 1px solid #ccc; color: #666; }
+    </style>
+</head>
+<body>
+<header>
+    <h1 th:text="${workshop != null} ? 'Edit Workshop' : 'Add New Workshop'"></h1>
+</header>
+
+<main>
+    <form th:action="${workshop != null} ? @{/workshops/edit/{id}(id=${workshop.id})} : @{/workshops/add}"
+          method="POST">
+
+        <label>Title:</label>
+        <input type="text" name="title" th:value="${workshop?.title}" required/>
+
+        <!-- ✅ Category field was missing from controller binding before -->
+        <label>Category:</label>
+        <input type="text" name="category" th:value="${workshop?.category}" required/>
+
+        <label>Price (MKD):</label>
+        <input type="number" name="price" min="0" step="0.01" th:value="${workshop?.price}" required/>
+
+        <label>Capacity (Seats):</label>
+        <input type="number" name="capacity" min="1" th:value="${workshop?.capacity}" required/>
+
+        <!-- ✅ CONDITIONAL INSTRUCTOR FIELD -->
+        <!-- INSTRUCTOR: Read-only, cannot change owner -->
+        <div sec:authorize="hasRole('INSTRUCTOR')">
+            <label>Instructor:</label>
+            <input type="text" class="readonly-field"
+                   th:value="${instructor.name + ' ' + instructor.surname}"
+                   readonly/>
+            <input type="hidden" name="instructorId" th:value="${instructor.id}"/>
+        </div>
+
+        <!-- ADMIN: Full dropdown to select any instructor -->
+        <div sec:authorize="hasRole('ADMIN')">
+            <label>Instructor:</label>
+            <select name="instructorId" required>
+                <option value="">-- Select Instructor --</option>
+                <option th:each="i : ${instructors}"
+                        th:value="${i.id}"
+                        th:text="${i.name + ' ' + i.surname}"
+                        th:selected="${workshop?.instructor?.id == i.id}">
+                </option>
+            </select>
+        </div>
+
+        <button type="submit">Save Workshop</button>
+    </form>
+
+    <p style="margin-top: 20px;">
+        <a th:href="@{/workshops}">← Back to Workshops</a>
+    </p>
+</main>
+</body>
+</html>
